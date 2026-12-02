@@ -1,0 +1,7 @@
+-r requirements.txt
+ipykernel==7.4.0
+nbconvert==7.17.2
+phik==0.12.5
+seaborn==0.13.2
+setuptools==80.9.0
+ydata-profiling==4.18.4
