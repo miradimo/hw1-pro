@@ -38,7 +38,7 @@ uv pip install -r requirements-notebook.txt
 .\.venv\Scripts\streamlit.exe run app.py
 ```
 
-Для запуска приложения с готовой моделью достаточно `requirements.txt`. В Streamlit Community Cloud точка входа — `app.py`, версия Python — 3.12. [Документация деплоя](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+Для запуска приложения с готовой моделью достаточно `requirements.txt`. Точка входа в Streamlit Community Cloud — `app.py`. Облачное окружение использует Python 3.14. В `requirements.txt` для него указана версия Matplotlib с готовым пакетом, а в локальном окружении Python 3.12 сохраняется исходная версия. [Документация деплоя](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
 
 ## Оценка приложения
 
