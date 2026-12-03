@@ -2,6 +2,8 @@
 
 Домашнее задание № 1, трек Pro. Модель оценивает цену продажи в индийских рупиях по характеристикам автомобиля. Условия и баллы приведены в [шаблоне задания](https://github.com/Murcha1990/ML_AI26/blob/main/homeworks/pro/AI_HW1_Regression_with_inference_pro.ipynb).
 
+**[Открыть приложение в Streamlit Community Cloud](https://ecpratxu3l5p9nqkeprbkn.streamlit.app/)**
+
 ## Результаты
 
 | Модель | R², весь test | R², без совпадений | MSE без совпадений, ₹² | В допуске ±10%, без совпадений | Асимметричные потери без совпадений |
